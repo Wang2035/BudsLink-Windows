@@ -264,7 +264,7 @@ Windows 把耳机的 HID 集合当成传感器设备（usage page `0x20`），`p
 ## 致谢与许可
 
 - Linux 原版 [BudsLink](https://github.com/maniacx/BudsLink) 作者 **maniacx**，本项目是它的 Windows 适配分支。
-- 头部追踪的 HID 思路参考 **Wang2035/RedmiBuds6Pro-HeadTrack**（未直接复用其算法，滤波链为本项目自研）。
+- 头部追踪的 HID 思路参考 **Wang2035/RedmiBuds6Pro-HeadTrack**。
 - 本项目以 **GPL-3.0-or-later** 发布，见 [LICENSE](LICENSE)。
 - `headtrack/` 下的 `HidReader.exe`、`KeepAlive.exe` 来自 **Wang2035/RedmiBuds6Pro-HeadTrack**，按其自带的 MIT 许可（见 `headtrack/LICENSE`）分发。
 
